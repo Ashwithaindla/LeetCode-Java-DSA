@@ -4,6 +4,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0344-reverse-string) |
 ## String
@@ -15,6 +16,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
