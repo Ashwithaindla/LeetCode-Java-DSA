@@ -23,12 +23,14 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Math
 |  |
@@ -36,13 +38,20 @@
 | [0007-reverse-integer](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
