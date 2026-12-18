@@ -26,6 +26,7 @@
 | [0075-sort-colors](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0283-move-zeroes) |
@@ -35,6 +36,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Math
@@ -49,6 +51,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
@@ -69,4 +72,16 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
