@@ -1,13 +1,19 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        int n =  nums.length;
-      HashMap<Integer,Integer> map = new HashMap<>();
-        for(int i = 0;i< n;i++){
-        map.put(nums[i],map.getOrDefault(nums[i],0)+1);
-      if (map.get(nums[i]) > n / 2) {
-            return nums[i];
-        } 
+     int el = 0;
+     int count = 0;
+     for(int i = 0;i<nums.length;i++){
+        if(count == 0){
+          el = nums[i];
+          count = 1;
         }
-        return -1;
+        else if(nums[i] == el){
+            count++;
+        }
+        else{
+            count--;
+        }
+     }
+     return el;
     }
 }
