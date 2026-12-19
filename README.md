@@ -37,6 +37,7 @@
 | [0283-move-zeroes](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0485-max-consecutive-ones) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
