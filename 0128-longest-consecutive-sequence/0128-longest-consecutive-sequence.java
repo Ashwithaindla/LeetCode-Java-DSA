@@ -7,10 +7,10 @@ class Solution {
             set.add(nums[i]);
          }
          for(int num : set){
-         if(num == Integer.MIN_VALUE || !set.contains(num-1)){
+         if(!set.contains(num-1)){
             int x = num;
             int count =  1;
-            while( x < Integer.MAX_VALUE  && set.contains(x+1)){
+            while(set.contains(x+1)){
                 x++;
                     count++;
             }
