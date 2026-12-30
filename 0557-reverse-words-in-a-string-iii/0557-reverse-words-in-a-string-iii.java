@@ -3,20 +3,21 @@ class Solution {
         int n = s.length();
         char[] arr = s.toCharArray();
         int start = 0;
-        for(int i = 0 ; i <= n ;i++){
-            if(i == n || arr[i] == ' '){
-               int left = start;
-               int right = i-1;
-            while(left < right){
-                char temp =  arr[left];
-                arr[left] = arr[right];
-                arr[right] = temp;
-                left++;
-                right--;
+        for(int end = 0 ; end <= n ;end++){
+            if( end == n || arr[end] == ' '){
+                reverse(arr,start,end-1);
+                start = end + 1;
             }
-            start = i + 1;
         }
+             return new String(arr);
+    }
+       private void reverse(char[] arr, int left, int right) {
+        while (left < right) {
+            char temp = arr[left];
+            arr[left] = arr[right];
+            arr[right] = temp;
+            left++;
+            right--;
         }
-     return new String(arr);
     }
 }
