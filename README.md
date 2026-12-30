@@ -21,6 +21,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0680-valid-palindrome-ii) |
 | [1446-consecutive-characters](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/1446-consecutive-characters) |
@@ -84,6 +85,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0454-4sum-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0454-4sum-ii) |
@@ -108,6 +110,7 @@
 | [0088-merge-sorted-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0645-set-mismatch) |
