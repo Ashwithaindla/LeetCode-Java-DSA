@@ -14,6 +14,7 @@
 | [0189-rotate-array](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0680-valid-palindrome-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0680-valid-palindrome-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -24,6 +25,7 @@
 | [0125-valid-palindrome](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/1108-defanging-an-ip-address) |
