@@ -17,6 +17,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0392-is-subsequence) |
+| [0541-reverse-string-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0680-valid-palindrome-ii) |
 | [0917-reverse-only-letters](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0917-reverse-only-letters) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -29,6 +30,7 @@
 | [0344-reverse-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0392-is-subsequence) |
+| [0541-reverse-string-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0709-to-lower-case) |
 | [0917-reverse-only-letters](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0917-reverse-only-letters) |
