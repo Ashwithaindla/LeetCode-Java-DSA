@@ -30,6 +30,7 @@
 | [1446-consecutive-characters](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/1446-consecutive-characters) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2047-number-of-valid-words-in-a-sentence](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/2047-number-of-valid-words-in-a-sentence) |
+| [3110-score-of-a-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/3110-score-of-a-string) |
 ## Array
 |  |
 | ------- |
