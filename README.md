@@ -25,6 +25,7 @@
 | [0242-valid-anagram](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0680-valid-palindrome-ii) |
+| [0709-to-lower-case](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0709-to-lower-case) |
 | [1446-consecutive-characters](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/1446-consecutive-characters) |
 | [2047-number-of-valid-words-in-a-sentence](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/2047-number-of-valid-words-in-a-sentence) |
 ## Array
