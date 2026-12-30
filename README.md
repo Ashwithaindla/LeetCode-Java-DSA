@@ -27,6 +27,7 @@
 | [0680-valid-palindrome-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0709-to-lower-case) |
 | [1446-consecutive-characters](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/1446-consecutive-characters) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2047-number-of-valid-words-in-a-sentence](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/2047-number-of-valid-words-in-a-sentence) |
 ## Array
 |  |
@@ -94,6 +95,7 @@
 | [0454-4sum-ii](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0454-4sum-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/0645-set-mismatch) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/Ashwithaindla/LeetCode-Java-DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Math
 |  |
 | ------- |
